@@ -1,1 +1,3 @@
-Welcome to the project-karvan wiki!
+ロビーとかクエストじゃなくて"世界"のRPG
+
+〜があるからこれ作っとこ・・・
